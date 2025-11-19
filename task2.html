@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Путешествия по Европе</title>
+    <link rel="stylesheet" href="styletask2.css">
+    <link rel="icon" href="ic.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+    <a href="#findtext1"> О проекте</a>
+    <a href="#findtext2"> Напраление</a>
+    <a href="#findtext3"> Галерея</a>
+    <a href="#findtext4"> Планирование</a>
+    <a href="#findtext5"> Контакты</a>   
+    </header>
+
+    <div>
+        <h1 id="findtext1">О проекте</h1>
+        <span> Добро пожаловать на сайт "Путешествия по Европе". Здесь Вы найдете информацию о самых интересных местах Европы. </span>
+    </div>
+
+   <div>
+        <h1 id="findtext2">Популярные направления</h1>
+        <h2> ТОП 5 направлений для путешествия по Европе:</h2>
+        <ol>
+            <li>Москва</li>
+            <li>Париж</li>
+            <li>Рим</li>
+            <li>Калининград</li>
+            <li>Прага</li>
+        </ol>
+        <h2>Сравнение направлений:</h2>
+        <table>
+            <tr style="background-color: rgb(145, 142, 142);">
+                <td><strong>Направление</strong></td>
+                <td><strong>Лучшее время для посещения</strong></td>
+                <td><strong>Средняя стоимость поездки</strong></td>
+            </tr>
+             <tr>
+                <td>Москва</td>
+                <td>май-июнь/сентябрь-октябрь</td>
+                <td>30 000 руб.</td>
+            </tr>
+             <tr>
+                <td>Париж</td>
+                <td>апрель-май/сентябрь-октябрь</td>
+                <td>60 000 руб.</td>
+            </tr>
+             <tr>
+                <td>Рим</td>
+                <td>Лучшее время для посещения</td>
+                <td>100 000 руб.</td>
+            </tr>
+             <tr>
+                <td>Калининград</td>
+                <td>июль-август</td>
+                <td>50 000 руб.</td>
+            </tr>
+             <tr>
+                <td>Прага</td>
+                <td>апрель-июнь/сентябрь-октябрь</td>
+                <td>80 000 руб.</td>
+            </tr>
+        </table>
+    </div> 
+   
+    <div>
+        <h1 id="findtext3">Галерея</h1>
+        <h3>Москва:</h3>
+        <img src="msk.jpg"> <br>
+        <span>
+            Москва - столица России,  многонациональный город на Москве-реке в западной части страны. К основным достопримечательностям относятся Кремль и Красная площадь с Храмом Василия Блаженного, ГУМом и Мавзолеем. Также стоит посетить Храм Христа Спасителя, Большой театр, Третьяковскую галерею, ВДНХ, парк «Зарядье» и небоскрёбы Москва-Сити.
+        </span> <br>
+
+        <h3>Париж:</h3>
+        <img src="paris.jpg"> <br>
+        <span>
+            Париж - столица Франции, один из главных европейских городов и мировой центр культуры, искусства, моды и гастрономии.  Самые известные достопримечательности Парижа – Эйфелева башня, собор Парижской Богоматери, Лувр и Версаль.
+        </span> <br>  
+
+        <h3>Рим:</h3>
+        <img src="rome.jpg"> <br>
+        <span>
+           Рим – столица Италии, огромный многонациональный город, история которого насчитывает почти три тысячи лет. Основными достопримечательностями являются Колизей, Пантеон, Римский форум, музей Ватикана. 
+        </span> <br>  
+                <h3>Калининград:</h3>
+        <img src="kgd.jpg"> <br>
+        <span>
+           Калинингра́д — город в России, являющийся самым западным областным центром Российской Федерации. Главные достопримечательности Калининграда: Кафедральный собор, Калининградский областной музей янтаря, руина замка Кенингсберг.
+        </span> <br>  
+                <h3>Прага:</h3>
+        <img src="praga.jpg"> <br>
+        <span>
+           Прага – столица Чехии, раскинувшаяся вдоль обоих берегов реки Влтавы и известная как Город ста шпилей. Основными достопримечательностями являются: Пражский град, Карлов мост, национальный музей, пороховая башня.
+        </span> <br>  
+    </div>
+
+    <div>
+        <h1 id="findtext4">Планирование путешествия</h1>
+       <form action="#" method="POST">
+        <label for="user_name">Ваше имя:</label> <br>
+        <input type="text" name="name" id="user_name" placeholder="Иван" required> <br>
+        
+        <label for="e_mail">Email: </label> <br>
+        <input type="email" name="email" id="e_mail" placeholder="ivan@yandex.ru" required> <br> <br>
+
+        <label for="user_city">Выберите направление:</label> <br>
+        <select name="city" id="user_city"> 
+            <option value="=msk">Москва</option> 
+            <option value="=paris">Париж</option> 
+            <option value="=rome">Рим</option> 
+            <option value="=kgd">Калининград</option> 
+            <option value="=praga">Прага</option>
+        </select> <br>
+
+      <label for="typejourney">Вид путешествия:</label>  <br>
+        <input type="radio" name="journey" id="typejourney" value="alone">Индивидуальное <br>
+        <input type="radio" name="journey" id="typejourney" value="group">Групповое <br>
+
+        <label for="addserv">Дополнтельные услуги:</label> <br>
+        <input type="checkbox" name="guide" value="yes" id="addserv"> Гид <br>
+        <input type="checkbox" name="transf" value="yes"id="addserv"> Трансфер <br>
+        <input type="checkbox" name="insur" value="yes"id="addserv"> Страховка <br>
+
+        <label for="mess">Комментарии и пожелания:</label> <br>
+        <textarea name="message" id=mess rows="3" cols="40"></textarea> <br>
+        <button>Отправить</button>
+        <button type="reset">Очистить форму</button>
+       </form> 
+
+
+    </div>
+
+    <div>
+        <h1 id="findtext5">Контакты</h1>
+        <p>Свяжитесь с нами для получения дополнительной информации</p>
+        <ul>
+            <li>Телефон:
+                <a href="tel:+79999990000"> +7-999-999-00-00</a>
+            </li>
+            <li>Email: 
+                <a href="mailto:info@travel.ru">info@travel.ru</a>
+            </li>
+            <li>Адрес: г. Новосибирск, ул. Комсомольская, д.36, офис 3.</li> <br>
+        </ul>
+    </div>
+    <footer class="footer">
+        <p style="text-align: center;"><strong>© 2025 Путешествия по Европе. Все права защищены.</strong></p>
+    </footer>
+</body>
+</html>

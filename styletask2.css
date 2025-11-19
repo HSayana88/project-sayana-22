@@ -1,0 +1,36 @@
+body{
+    background-color: #bef5f5;
+}
+
+a:hover{
+    color: blue;
+}
+h1, h2, h3 {
+    color:rgb(22, 19, 158);
+}
+div{
+    background-color: white;
+
+}
+
+table, tr, td {
+    border: 1px solid black; 
+}
+table {
+    border-collapse: collapse;
+}
+    td {
+        padding: 5px;
+    }
+button {
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+
+}
+button:hover {
+transition: 1s;
+background-color:rgb(11, 11, 59);
+cursor: pointer;
+
+}
